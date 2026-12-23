@@ -1,0 +1,241 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "freshjuice-themes",
+  "name": "FreshJuice Themes",
+  "version": "0.1.0",
+  "description": "Dark app, editor, and terminal themes for Orca.",
+  "author": {
+    "name": "Alex Zappa @ FreshJuice"
+  },
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "neon-blackcurrant",
+        "title": "FreshJuice: Neon Blackcurrant",
+        "path": "themes/neon-blackcurrant.json"
+      },
+      {
+        "id": "neon-blackcurrant-hc",
+        "title": "FreshJuice: Neon Blackcurrant High Contrast",
+        "path": "themes/neon-blackcurrant-hc.json"
+      },
+      {
+        "id": "blue-curacao",
+        "title": "FreshJuice: Blue Curaçao",
+        "path": "themes/blue-curacao.json"
+      },
+      {
+        "id": "blue-curacao-hc",
+        "title": "FreshJuice: Blue Curaçao High Contrast",
+        "path": "themes/blue-curacao-hc.json"
+      },
+      {
+        "id": "blueberry-blast",
+        "title": "FreshJuice: Blueberry Blast",
+        "path": "themes/blueberry-blast.json"
+      },
+      {
+        "id": "blueberry-blast-hc",
+        "title": "FreshJuice: Blueberry Blast High Contrast",
+        "path": "themes/blueberry-blast-hc.json"
+      },
+      {
+        "id": "cyber-banana",
+        "title": "FreshJuice: Cyber Banana",
+        "path": "themes/cyber-banana.json"
+      },
+      {
+        "id": "cyber-banana-hc",
+        "title": "FreshJuice: Cyber Banana High Contrast",
+        "path": "themes/cyber-banana-hc.json"
+      },
+      {
+        "id": "deep-space",
+        "title": "FreshJuice: Deep Space",
+        "path": "themes/deep-space.json"
+      },
+      {
+        "id": "deep-space-hc",
+        "title": "FreshJuice: Deep Space High Contrast",
+        "path": "themes/deep-space-hc.json"
+      },
+      {
+        "id": "dragon-fruit",
+        "title": "FreshJuice: Dragon Fruit",
+        "path": "themes/dragon-fruit.json"
+      },
+      {
+        "id": "dragon-fruit-hc",
+        "title": "FreshJuice: Dragon Fruit High Contrast",
+        "path": "themes/dragon-fruit-hc.json"
+      },
+      {
+        "id": "electric-lime",
+        "title": "FreshJuice: Electric Lime",
+        "path": "themes/electric-lime.json"
+      },
+      {
+        "id": "electric-lime-hc",
+        "title": "FreshJuice: Electric Lime High Contrast",
+        "path": "themes/electric-lime-hc.json"
+      },
+      {
+        "id": "neon-district",
+        "title": "FreshJuice: Neon District",
+        "path": "themes/neon-district.json"
+      },
+      {
+        "id": "neon-district-hc",
+        "title": "FreshJuice: Neon District High Contrast",
+        "path": "themes/neon-district-hc.json"
+      },
+      {
+        "id": "spicy-mango",
+        "title": "FreshJuice: Spicy Mango",
+        "path": "themes/spicy-mango.json"
+      },
+      {
+        "id": "spicy-mango-hc",
+        "title": "FreshJuice: Spicy Mango High Contrast",
+        "path": "themes/spicy-mango-hc.json"
+      },
+      {
+        "id": "synthwave",
+        "title": "FreshJuice: Synthwave",
+        "path": "themes/synthwave.json"
+      },
+      {
+        "id": "synthwave-hc",
+        "title": "FreshJuice: Synthwave High Contrast",
+        "path": "themes/synthwave-hc.json"
+      },
+      {
+        "id": "tokyo-neo",
+        "title": "FreshJuice: Tokyo Neo",
+        "path": "themes/tokyo-neo.json"
+      },
+      {
+        "id": "tokyo-neo-hc",
+        "title": "FreshJuice: Tokyo Neo High Contrast",
+        "path": "themes/tokyo-neo-hc.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "neon-blackcurrant",
+        "title": "FreshJuice: Neon Blackcurrant",
+        "path": "terminal/neon-blackcurrant.json"
+      },
+      {
+        "id": "neon-blackcurrant-hc",
+        "title": "FreshJuice: Neon Blackcurrant High Contrast",
+        "path": "terminal/neon-blackcurrant-hc.json"
+      },
+      {
+        "id": "blue-curacao",
+        "title": "FreshJuice: Blue Curaçao",
+        "path": "terminal/blue-curacao.json"
+      },
+      {
+        "id": "blue-curacao-hc",
+        "title": "FreshJuice: Blue Curaçao High Contrast",
+        "path": "terminal/blue-curacao-hc.json"
+      },
+      {
+        "id": "blueberry-blast",
+        "title": "FreshJuice: Blueberry Blast",
+        "path": "terminal/blueberry-blast.json"
+      },
+      {
+        "id": "blueberry-blast-hc",
+        "title": "FreshJuice: Blueberry Blast High Contrast",
+        "path": "terminal/blueberry-blast-hc.json"
+      },
+      {
+        "id": "cyber-banana",
+        "title": "FreshJuice: Cyber Banana",
+        "path": "terminal/cyber-banana.json"
+      },
+      {
+        "id": "cyber-banana-hc",
+        "title": "FreshJuice: Cyber Banana High Contrast",
+        "path": "terminal/cyber-banana-hc.json"
+      },
+      {
+        "id": "deep-space",
+        "title": "FreshJuice: Deep Space",
+        "path": "terminal/deep-space.json"
+      },
+      {
+        "id": "deep-space-hc",
+        "title": "FreshJuice: Deep Space High Contrast",
+        "path": "terminal/deep-space-hc.json"
+      },
+      {
+        "id": "dragon-fruit",
+        "title": "FreshJuice: Dragon Fruit",
+        "path": "terminal/dragon-fruit.json"
+      },
+      {
+        "id": "dragon-fruit-hc",
+        "title": "FreshJuice: Dragon Fruit High Contrast",
+        "path": "terminal/dragon-fruit-hc.json"
+      },
+      {
+        "id": "electric-lime",
+        "title": "FreshJuice: Electric Lime",
+        "path": "terminal/electric-lime.json"
+      },
+      {
+        "id": "electric-lime-hc",
+        "title": "FreshJuice: Electric Lime High Contrast",
+        "path": "terminal/electric-lime-hc.json"
+      },
+      {
+        "id": "neon-district",
+        "title": "FreshJuice: Neon District",
+        "path": "terminal/neon-district.json"
+      },
+      {
+        "id": "neon-district-hc",
+        "title": "FreshJuice: Neon District High Contrast",
+        "path": "terminal/neon-district-hc.json"
+      },
+      {
+        "id": "spicy-mango",
+        "title": "FreshJuice: Spicy Mango",
+        "path": "terminal/spicy-mango.json"
+      },
+      {
+        "id": "spicy-mango-hc",
+        "title": "FreshJuice: Spicy Mango High Contrast",
+        "path": "terminal/spicy-mango-hc.json"
+      },
+      {
+        "id": "synthwave",
+        "title": "FreshJuice: Synthwave",
+        "path": "terminal/synthwave.json"
+      },
+      {
+        "id": "synthwave-hc",
+        "title": "FreshJuice: Synthwave High Contrast",
+        "path": "terminal/synthwave-hc.json"
+      },
+      {
+        "id": "tokyo-neo",
+        "title": "FreshJuice: Tokyo Neo",
+        "path": "terminal/tokyo-neo.json"
+      },
+      {
+        "id": "tokyo-neo-hc",
+        "title": "FreshJuice: Tokyo Neo High Contrast",
+        "path": "terminal/tokyo-neo-hc.json"
+      }
+    ]
+  }
+}
